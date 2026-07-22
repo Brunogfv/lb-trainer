@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${SUPABASE_HOST:localhost}:5432/${SUPABASE_DB:lbtrainer}
+    username: ${SUPABASE_USER:postgres}
+    password: ${SUPABASE_PASSWORD:postgres}
+  jpa:
+    show-sql: false
+  jwt:
+    secret: ${JWT_SECRET}

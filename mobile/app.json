@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "LB Trainer",
+    "slug": "lb-trainer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lbtrainer",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1A1A2E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lbtrainer.app"
+    },
+    "android": {
+      "package": "com.lbtrainer.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1A2E"
+      }
+    },
+    "platforms": ["ios", "android"]
+  }
+}
